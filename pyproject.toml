@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-clob-tools"
+version = "0.1.0"
+description = "Optional native acceleration tools for py-clob-client-v2"
+readme = "README.md"
+requires-python = ">=3.9.10"
+dependencies = ["py-clob-client-v2>=1.0.1"]
+license = "MIT"
+authors = [
+    {name = "PinBar"},
+]
+keywords = ["polymarket", "clob", "secp256k1", "signing", "latency"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: C",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/tosmart01/fast-clob-tools"
+Repository = "https://github.com/tosmart01/fast-clob-tools"
+Issues = "https://github.com/tosmart01/fast-clob-tools/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

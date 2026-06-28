@@ -1,0 +1,1 @@
+include src/fast_clob_tools/_fast_poly_c.c
