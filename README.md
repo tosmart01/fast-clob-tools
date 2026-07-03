@@ -263,8 +263,7 @@ install_patch(prewarm=True)   # lower first real order latency
 This demo uses a fake private key and signs one V2 limit order locally. It does
 not submit anything to Polymarket.
 
-```bash
-python - <<'PY'
+```python
 import time
 
 from fast_clob_tools import install_patch, is_native_available
@@ -289,7 +288,7 @@ elapsed_us = (time.perf_counter_ns() - start) / 1_000
 
 print(f"signature={signed_order.signature[:18]}... chars={len(signed_order.signature)}")
 print(f"elapsed_us={elapsed_us:.2f}")
-PY
+
 ```
 
 ## Development
